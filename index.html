@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>優久大學聯盟統計 Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+</head>
+
+<body>
+
+    <h1>優久大學聯盟成員學校外國學生比例統計</h1>
+
+    <div class="dashboard">
+
+        <div class="card left-panel">
+            <h2>111~114優久各校外國學生比例排行</h2>
+            <canvas id="barChart"></canvas>
+        </div>
+
+        <div class="card right-panel">
+
+            <div class="controls">
+
+                <label>選擇學校：</label>
+
+                <select id="schoolSelect">
+                    <option>輔仁大學</option>
+                    <option>淡江大學</option>
+                    <option>東吳大學</option>
+                    <option>銘傳大學</option>
+                    <option>實踐大學</option>
+                    <option>中國文化大學</option>
+                    <option>世新大學</option>
+                    <option>臺北醫學大學</option>
+                    <option>中原大學</option>
+                    <option>大同大學</option>
+                    <option>東海大學</option>
+                    <option>靜宜大學</option>
+                </select>
+
+                <button id="resetBtn">Reset</button>
+
+            </div>
+
+            <h2 id="chartTitle">輔仁大學歷年外國學生比例</h2>
+
+            <canvas id="lineChart"></canvas>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
